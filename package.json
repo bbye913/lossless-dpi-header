@@ -1,0 +1,65 @@
+{
+  "name": "lossless-dpi-header",
+  "version": "0.1.0",
+  "description": "Zero-dependency lossless PNG (pHYs) and JPEG (JFIF/Exif/Photoshop 8BIM) DPI binary header inspector & rewriter for Browser and Node.js.",
+  "type": "module",
+  "license": "MIT",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "lossless-dpi-header": "./bin/lossless-dpi.mjs",
+    "lossless-dpi": "./bin/lossless-dpi.mjs"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "assets",
+    "LICENSE",
+    "README.md",
+    "SKILL.md"
+  ],
+  "homepage": "https://artpreplab.com/tools/dpi-converter",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bbye913/lossless-dpi-header.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bbye913/lossless-dpi-header/issues"
+  },
+  "keywords": [
+    "dpi",
+    "ppi",
+    "png",
+    "phys",
+    "jpeg",
+    "exif",
+    "jfif",
+    "photoshop",
+    "8bim",
+    "cmyk",
+    "300-dpi",
+    "prepress",
+    "print-on-demand",
+    "lossless",
+    "zero-dependency"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "tsc -p tsconfig.json && node --test test/*.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}

@@ -1,10 +1,12 @@
 # lossless-dpi-header
 
 [![Live Browser Demo](https://img.shields.io/badge/Live%20Browser%20Demo-Free%2C%20Local%2C%20No%20Upload-0f766e?style=for-the-badge)](https://artpreplab.com/tools/dpi-converter)
+[![npm version](https://img.shields.io/npm/v/lossless-dpi-header?style=for-the-badge&color=cb3837)](https://www.npmjs.com/package/lossless-dpi-header)
 [![License: MIT](https://img.shields.io/badge/License-MIT-334155?style=for-the-badge)](./LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-0f766e?style=for-the-badge)](./package.json)
 
 > **Live Browser Demo (Free, Local, No Upload):** Inspect and rewrite PNG and JPEG DPI headers directly in your browser at **[artpreplab.com/tools/dpi-converter](https://artpreplab.com/tools/dpi-converter)**.
+> **Technical Deep Dive:** [Rewriting PNG and JPEG DPI Headers in Pure JavaScript Without Decoding a Single Pixel](https://dev.to/bbye913/rewriting-png-and-jpeg-dpi-headers-in-pure-javascript-without-decoding-a-single-pixel-3o3k) (DEV Community).
 
 ![Canvas re-encoding vs lossless-dpi-header binary patching](./assets/lossless-vs-canvas.svg)
 
